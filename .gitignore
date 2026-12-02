@@ -1,0 +1,12 @@
+# Governed data stays in credentialed S3, never in git
+*.csv
+*.tsv
+*.h5
+*.parquet
+*.xlsx
+*.docx
+.DS_Store
+.Rhistory
+~$*
+.ipynb_checkpoints/
+__pycache__/
